@@ -22076,7 +22076,8 @@
       "r1": 105.5,
       "close": 100.5
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22107,7 +22108,8 @@
       "r1": 2370.0,
       "close": 2285.0
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22138,7 +22140,8 @@
       "r1": 4023.2,
       "close": 3830.0
     },
-    "realized": null
+    "realized": "base",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22169,7 +22172,8 @@
       "r1": 45.0,
       "close": 39.2
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22200,7 +22204,8 @@
       "r1": 114.5,
       "close": 109.0
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22231,7 +22236,8 @@
       "r1": 351.5,
       "close": 309.5
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22262,7 +22268,8 @@
       "r1": 545.7,
       "close": 504.0
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22293,7 +22300,8 @@
       "r1": 289.0,
       "close": 288.0
     },
-    "realized": null
+    "realized": "bull",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-10",
@@ -22324,7 +22332,8 @@
       "r1": 26.6,
       "close": 25.9
     },
-    "realized": null
+    "realized": "risk",
+    "ex_div_adjusted": true
   },
   {
     "date": "2026-11-11",
@@ -27562,6 +27571,316 @@
       "defense": 29.6,
       "r1": 36.2,
       "close": 34.4
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "2303",
+    "bucket": "red_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 50,
+      "base": 35,
+      "bull": 15
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 50
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 15
+      }
+    ],
+    "levels": {
+      "defense": 79.4,
+      "r1": 92.3,
+      "close": 88.9
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "2330",
+    "bucket": "red_x_red",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 60,
+      "base": 30,
+      "bull": 10
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 60
+      },
+      {
+        "id": "base",
+        "prob_pct": 30
+      },
+      {
+        "id": "bull",
+        "prob_pct": 10
+      }
+    ],
+    "levels": {
+      "defense": 1959.6,
+      "r1": 2209.8,
+      "close": 2130.0
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "2454",
+    "bucket": "red_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 50,
+      "base": 35,
+      "bull": 15
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 50
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 15
+      }
+    ],
+    "levels": {
+      "defense": 3350.0,
+      "r1": 3839.8,
+      "close": 3775.0
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "3481",
+    "bucket": "red_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 50,
+      "base": 35,
+      "bull": 15
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 50
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 15
+      }
+    ],
+    "levels": {
+      "defense": 28.9,
+      "r1": 34.8,
+      "close": 34.0
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "2471",
+    "bucket": "green_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 36,
+      "base": 35,
+      "bull": 29
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 36
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 29
+      }
+    ],
+    "levels": {
+      "defense": 68.0,
+      "r1": 77.6,
+      "close": 73.9
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "6221",
+    "bucket": "green_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "base": 35,
+      "bull": 34,
+      "risk": 31
+    },
+    "scenarios": [
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 34
+      },
+      {
+        "id": "risk",
+        "prob_pct": 31
+      }
+    ],
+    "levels": {
+      "defense": 34.6,
+      "r1": 39.5,
+      "close": 37.6
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "3701",
+    "bucket": "green_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 36,
+      "base": 35,
+      "bull": 29
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 36
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 29
+      }
+    ],
+    "levels": {
+      "defense": 59.0,
+      "r1": 67.3,
+      "close": 64.1
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "6505",
+    "bucket": "red_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 50,
+      "base": 35,
+      "bull": 15
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 50
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 15
+      }
+    ],
+    "levels": {
+      "defense": 77.4,
+      "r1": 86.7,
+      "close": 85.2
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "6108",
+    "bucket": "yellow_x_yellow",
+    "model_version": "v1",
+    "raw_probs": {
+      "risk": 38,
+      "base": 35,
+      "bull": 27
+    },
+    "scenarios": [
+      {
+        "id": "risk",
+        "prob_pct": 38
+      },
+      {
+        "id": "base",
+        "prob_pct": 35
+      },
+      {
+        "id": "bull",
+        "prob_pct": 27
+      }
+    ],
+    "levels": {
+      "defense": 31.0,
+      "r1": 36.3,
+      "close": 34.5
+    },
+    "realized": null
+  },
+  {
+    "date": "2026-12-08",
+    "stock_id": "9933",
+    "bucket": "green_x_green",
+    "model_version": "v1",
+    "raw_probs": {
+      "bull": 40,
+      "base": 37,
+      "risk": 23
+    },
+    "scenarios": [
+      {
+        "id": "bull",
+        "prob_pct": 40
+      },
+      {
+        "id": "base",
+        "prob_pct": 37
+      },
+      {
+        "id": "risk",
+        "prob_pct": 23
+      }
+    ],
+    "levels": {
+      "defense": 55.2,
+      "r1": 64.2,
+      "close": 60.0
     },
     "realized": null
   }
