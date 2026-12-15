@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_date": "2026-12-11",
-    "generated_at": "2026-12-12T07:58:22+08:00",
+    "data_date": "2026-12-14",
+    "generated_at": "2026-12-15T10:40:29+08:00",
     "sources": [
       "FinMind",
       "yfinance"
@@ -13,29 +13,29 @@
     "risk_temp": 5,
     "conclusion": "盤勢中性，維持既有部位觀察。",
     "taiex": {
-      "close": 36814.4,
-      "change_pct": -5.31
+      "close": 37028.2,
+      "change_pct": 0.58
     },
     "us": [
       {
         "id": "SPX",
         "name": "S&P 500",
-        "change_pct": 0.28
+        "change_pct": -1.15
       },
       {
         "id": "NDX",
         "name": "Nasdaq 100",
-        "change_pct": 1.28
+        "change_pct": -1.37
       },
       {
         "id": "SOX",
         "name": "費城半導體",
-        "change_pct": 4.24
+        "change_pct": -3.07
       },
       {
         "id": "VIX",
         "name": "VIX",
-        "change_pct": -11.36
+        "change_pct": 5.85
       }
     ]
   },
@@ -57,45 +57,45 @@
     {
       "id": "2303",
       "name": "聯電",
-      "close": 83.4,
-      "change_pct": -5.33,
+      "close": 82.5,
+      "change_pct": -1.08,
       "decision": {
         "action": "觀望",
         "readable_reason": "因為基本面沒惡化，所以先觀望不進場。",
-        "defense_price": 76.7
+        "defense_price": 75.9
       }
     },
     {
       "id": "2330",
       "name": "台積電",
-      "close": 2010.0,
-      "change_pct": -4.74,
+      "close": 2050.0,
+      "change_pct": 1.99,
       "decision": {
         "action": "續抱",
         "readable_reason": "因為基本面沒惡化，所以續抱不動。（此為波段層判斷，不影響定期定額核心部位）",
-        "defense_price": 1849.2
+        "defense_price": 1886.0
       }
     },
     {
       "id": "2454",
       "name": "聯發科",
-      "close": 3485.0,
-      "change_pct": -8.17,
+      "close": 3450.0,
+      "change_pct": -1.0,
       "decision": {
         "action": "觀望",
         "readable_reason": "因為基本面沒惡化，所以先觀望不進場；但估值偏貴是風險。",
-        "defense_price": 3206.2
+        "defense_price": 3174.0
       }
     },
     {
       "id": "3481",
       "name": "群創",
-      "close": 30.9,
-      "change_pct": -8.3,
+      "close": 29.6,
+      "change_pct": -4.2,
       "decision": {
         "action": "觀望",
         "readable_reason": "因為基本面沒惡化，所以先觀望不進場。",
-        "defense_price": 28.5
+        "defense_price": 27.3
       }
     }
   ],
@@ -105,7 +105,7 @@
       "id": "2303",
       "name": "聯電",
       "type": "defense",
-      "price": 76.7,
+      "price": 75.9,
       "direction": "below",
       "source": "tracked"
     },
@@ -113,7 +113,7 @@
       "id": "2303",
       "name": "聯電",
       "type": "entry",
-      "price": 89.9,
+      "price": 89.2,
       "direction": "above",
       "source": "tracked"
     },
@@ -121,7 +121,7 @@
       "id": "2330",
       "name": "台積電",
       "type": "defense",
-      "price": 1849.2,
+      "price": 1886.0,
       "direction": "below",
       "source": "tracked"
     },
@@ -129,7 +129,7 @@
       "id": "2454",
       "name": "聯發科",
       "type": "defense",
-      "price": 3206.2,
+      "price": 3174.0,
       "direction": "below",
       "source": "tracked"
     },
@@ -137,7 +137,7 @@
       "id": "2454",
       "name": "聯發科",
       "type": "entry",
-      "price": 3786.0,
+      "price": 3768.8,
       "direction": "above",
       "source": "tracked"
     },
@@ -145,7 +145,7 @@
       "id": "3481",
       "name": "群創",
       "type": "defense",
-      "price": 28.5,
+      "price": 27.3,
       "direction": "below",
       "source": "tracked"
     },
@@ -153,23 +153,31 @@
       "id": "3481",
       "name": "群創",
       "type": "entry",
-      "price": 33.7,
+      "price": 33.4,
       "direction": "above",
       "source": "tracked"
     },
     {
-      "id": "2468",
-      "name": "華經",
+      "id": "2033",
+      "name": "佳大",
       "type": "entry",
-      "price": 74.2,
+      "price": 74.0,
       "direction": "above",
       "source": "picks"
     },
     {
-      "id": "2471",
-      "name": "資通",
+      "id": "4174",
+      "name": "浩鼎",
       "type": "entry",
-      "price": 79.8,
+      "price": 109.5,
+      "direction": "above",
+      "source": "picks"
+    },
+    {
+      "id": "2466",
+      "name": "冠西電",
+      "type": "entry",
+      "price": 396.4,
       "direction": "above",
       "source": "picks"
     },
@@ -177,7 +185,7 @@
       "id": "3701",
       "name": "大眾控",
       "type": "entry",
-      "price": 58.9,
+      "price": 58.5,
       "direction": "above",
       "source": "picks"
     },
@@ -185,7 +193,7 @@
       "id": "4916",
       "name": "事欣科",
       "type": "entry",
-      "price": 110.2,
+      "price": 107.6,
       "direction": "above",
       "source": "picks"
     },
@@ -193,15 +201,7 @@
       "id": "9933",
       "name": "中鼎",
       "type": "entry",
-      "price": 64.2,
-      "direction": "above",
-      "source": "picks"
-    },
-    {
-      "id": "1476",
-      "name": "儒鴻",
-      "type": "entry",
-      "price": 401.5,
+      "price": 57.1,
       "direction": "above",
       "source": "picks"
     }
@@ -215,19 +215,19 @@
   },
   "events": [],
   "track_stats": {
-    "n": 1001,
-    "closed": 951,
-    "hit_rate_5d": 0.466,
+    "n": 1011,
+    "closed": 960,
+    "hit_rate_5d": 0.463,
     "hit_rate_20d": 0.771,
     "hit_rate_60d": 0.778,
-    "note": "已結算 951 筆。命中率口徑：看多建議報酬為正、防禦（減碼）建議報酬不為正即算命中；觀望（無方向主張）不列入統計。",
+    "note": "已結算 960 筆。命中率口徑：看多建議報酬為正、防禦（減碼）建議報酬不為正即算命中；觀望（無方向主張）不列入統計。",
     "by_timeframe": {
       "short": {
         "n": 0,
         "hit_rate": null
       },
       "swing": {
-        "n": 1001,
+        "n": 1011,
         "hit_rate": 0.771
       },
       "long": {
@@ -242,22 +242,11 @@
     "todos": []
   },
   "delta": {
-    "since": "2026-12-10",
-    "items": [
-      "風險溫度 8→5",
-      "大盤狀態 偏空防禦→中性"
-    ]
+    "since": "2026-12-11",
+    "items": []
   },
   "market_battle": {
     "ohlc": [
-      {
-        "d": "2026-09-14",
-        "o": 46010.7,
-        "h": 46050.2,
-        "l": 45398.4,
-        "c": 45862.5,
-        "v": null
-      },
       {
         "d": "2026-09-15",
         "o": 45847.3,
@@ -729,6 +718,14 @@
         "l": 36743.8,
         "c": 36814.4,
         "v": null
+      },
+      {
+        "d": "2026-12-14",
+        "o": 37322.0,
+        "h": 37811.6,
+        "l": 36908.4,
+        "c": 37028.2,
+        "v": null
       }
     ],
     "key_levels": {
@@ -736,9 +733,9 @@
         35442.4
       ],
       "resistances": [
-        39424.3,
-        44014.9,
-        49968.9
+        39223.7,
+        43867.6,
+        44539.2
       ]
     },
     "scenarios": {
@@ -747,15 +744,15 @@
       "scenarios": [
         {
           "id": "risk",
-          "trigger": "已跌破MA60 44,015，觀察能否止穩",
+          "trigger": "已跌破MA60 43,868，觀察能否止穩",
           "price_path": [
-            44014.9,
-            36814.4,
-            39424.3
+            43867.6,
+            37028.2,
+            39223.7
           ],
-          "price_path_text": "已跌破 44,015（MA60）→ 現價 36,814 → 續探 39,424（MA20），守穩才反彈",
+          "price_path_text": "已跌破 43,868（MA60）→ 現價 37,028 → 續探 39,224（MA20），守穩才反彈",
           "narrative": "跌破季線代表大盤結構轉弱，先降曝險保守以對，等止穩訊號再評估回補。",
-          "invalidation": "站回 44,015（MA60）本劇本失效，切換劇本二。",
+          "invalidation": "站回 43,868（MA60）本劇本失效，切換劇本二。",
           "action": {
             "stance": "reduce",
             "text": "降曝險，控制股票總部位比重"
@@ -767,36 +764,36 @@
           "id": "base",
           "trigger": "收盤守住 35,442（近20日低）",
           "price_path": [
-            36814.4,
+            37028.2,
             35442.4,
-            39424.3
+            39223.7
           ],
-          "price_path_text": "36,814 → 回測 35,442（近20日低）→ 反彈 39,424（MA20）震盪",
+          "price_path_text": "37,028 → 回測 35,442（近20日低）→ 反彈 39,224（MA20）震盪",
           "narrative": "大盤空頭排列尚未扭轉，指數在近20日低與MA20之間震盪尋底，反彈至壓力後仍拉回，等外資止賣訊號再說。",
           "invalidation": "收盤跌破 35,442 本劇本失效，切換劇本一。",
           "action": {
             "stance": "hold",
             "text": "維持防禦，不因單一劇本加減碼"
           },
-          "probability_pct": 20,
+          "probability_pct": 25,
           "title": "劇本二・守住近20日低"
         },
         {
           "id": "bull",
-          "trigger": "收盤站上 39,424（MA20）且外資連 2 日買超",
+          "trigger": "收盤站上 39,224（MA20）且外資連 2 日買超",
           "price_path": [
-            36814.4,
-            39424.3,
-            44014.9
+            37028.2,
+            39223.7,
+            43867.6
           ],
-          "price_path_text": "36,814 → 挑戰 39,424（MA20）→ 突破後上看 44,015（MA60）",
+          "price_path_text": "37,028 → 挑戰 39,224（MA20）→ 突破後上看 43,868（MA60）",
           "narrative": "站上MA20且外資買盤延續，才是轉強訊號。站不穩前仍以區間對待，不追高。",
-          "invalidation": "站上 39,424 後量縮不過，本劇本失效，切換劇本一。",
+          "invalidation": "站上 39,224 後量縮不過，本劇本失效，切換劇本一。",
           "action": {
             "stance": "small_entry",
             "text": "可回補試單，不重壓"
           },
-          "probability_pct": 20,
+          "probability_pct": 15,
           "title": "劇本三・站上MA20"
         }
       ],
@@ -805,9 +802,9 @@
     },
     "flow": {
       "foreign_streak": {
-        "direction": "sell",
-        "days": 6,
-        "latest_yi": -501.9
+        "direction": "buy",
+        "days": 1,
+        "latest_yi": 249.1
       },
       "leading_sectors": [
         "軍工航太",
@@ -816,17 +813,17 @@
       "us_overnight": [
         {
           "id": "SPX",
-          "change_pct": 0.28
+          "change_pct": -1.15
         },
         {
           "id": "SOX",
-          "change_pct": 4.24
+          "change_pct": -3.07
         }
       ]
     },
     "forecast_range_m1": [
-      31069.37,
-      42712.41
+      31535.98,
+      43491.76
     ]
   },
   "picks": {
@@ -836,44 +833,66 @@
     "pools": {
       "actionable": [
         {
-          "id": "2468",
-          "name": "華經",
-          "close": 70.7,
+          "id": "2033",
+          "name": "佳大",
+          "close": 70.5,
           "score": 85.0,
           "confidence": 70,
-          "action_summary": "拉回布局區 69.2-70.7，跌破 65.0 停損（試單上限 10 萬）",
+          "action_summary": "拉回布局區 68.3-70.5，跌破 64.9 停損（試單上限 10 萬）",
           "entry_zone": [
-            69.2,
-            70.7
+            68.3,
+            70.5
           ],
-          "defense_price": 65.0,
-          "invalidation": "跌破 65.0 或營收 YoY 連 2 月轉負",
+          "defense_price": 64.9,
+          "invalidation": "跌破 64.9 或營收 YoY 連 2 月轉負",
           "reasons": [
-            "均線多頭排列（MA20 69 > MA60 57）",
-            "60 日 RS +97.5%",
-            "R/R 約 3.0（目標 83／防守 66.5）"
+            "均線多頭排列（MA20 68 > MA60 60）",
+            "60 日 RS +164.5%",
+            "R/R 約 2.7（目標 84／防守 65.5）"
           ],
           "sector": null,
           "tenure_days": 1,
           "rank_move": "−"
         },
         {
-          "id": "2471",
-          "name": "資通",
-          "close": 76.0,
-          "score": 85.0,
-          "confidence": 70,
-          "action_summary": "拉回布局區 70.9-76.0，跌破 69.9 停損（試單上限 10 萬）",
+          "id": "4174",
+          "name": "浩鼎",
+          "close": 116.5,
+          "score": 75.0,
+          "confidence": 62,
+          "action_summary": "拉回布局區 109.5-116.5，跌破 99.0 停損（試單上限 10 萬）",
           "entry_zone": [
-            70.9,
-            76.0
+            109.5,
+            116.5
           ],
-          "defense_price": 69.9,
-          "invalidation": "跌破 69.9 或營收 YoY 連 2 月轉負",
+          "defense_price": 99.0,
+          "invalidation": "跌破 99.0 或營收 YoY 連 2 月轉負",
           "reasons": [
-            "均線多頭排列（MA20 71 > MA60 59）",
-            "60 日 RS +52.6%",
-            "R/R 約 2.3（目標 94／防守 68.0）"
+            "20 日動能 +63.4%",
+            "站回 MA20（74.1）",
+            "帶量突破 20 日高 109.5（量能 2.0×）"
+          ],
+          "sector": null,
+          "tenure_days": 1,
+          "rank_move": "−"
+        },
+        {
+          "id": "2466",
+          "name": "冠西電",
+          "close": 383.0,
+          "score": 75.0,
+          "confidence": 62,
+          "action_summary": "拉回布局區 383.0-396.4，跌破 325.6 停損（試單上限 10 萬）",
+          "entry_zone": [
+            383.0,
+            396.4
+          ],
+          "defense_price": 325.6,
+          "invalidation": "跌破 325.6 或營收 YoY 連 2 月轉負",
+          "reasons": [
+            "均線多頭排列（MA20 396 > MA60 288）",
+            "60 日 RS +271.8%",
+            "R/R 約 6.1（目標 477／防守 367.7）"
           ],
           "sector": null,
           "tenure_days": 1,
@@ -882,24 +901,24 @@
         {
           "id": "3701",
           "name": "大眾控",
-          "close": 58.5,
+          "close": 56.2,
           "score": 75.0,
           "confidence": 62,
-          "action_summary": "拉回布局區 58.5-58.9，跌破 49.7 停損（試單上限 10 萬）",
+          "action_summary": "拉回布局區 56.2-58.5，跌破 47.8 停損（試單上限 10 萬）",
           "entry_zone": [
-            58.5,
-            58.9
+            56.2,
+            58.5
           ],
-          "defense_price": 49.7,
-          "invalidation": "跌破 49.7 或營收 YoY 連 2 月轉負",
+          "defense_price": 47.8,
+          "invalidation": "跌破 47.8 或營收 YoY 連 2 月轉負",
           "reasons": [
-            "均線多頭排列（MA20 59 > MA60 55）",
-            "60 日 RS +46.6%",
-            "R/R 約 7.8（目標 76／防守 56.2）"
+            "均線多頭排列（MA20 59 > MA60 56）",
+            "60 日 RS +41.2%",
+            "R/R 約 7.0（目標 72／防守 54.0）"
           ],
           "sector": null,
-          "tenure_days": 2,
-          "rank_move": "−"
+          "tenure_days": 3,
+          "rank_move": "↓"
         }
       ],
       "on_deck": [],
@@ -907,85 +926,61 @@
         {
           "id": "4916",
           "name": "事欣科",
-          "close": 105.0,
-          "score": 89.4,
+          "close": 102.5,
+          "score": 89.6,
           "confidence": 73,
-          "action_summary": "分批佈局區 102.4-105.0，跌破 96.6 停損（試單上限 10 萬）",
+          "action_summary": "分批佈局區 102.3-102.5，跌破 94.3 停損（試單上限 10 萬）",
           "entry_zone": [
-            102.4,
-            105.0
+            102.3,
+            102.5
           ],
-          "defense_price": 96.6,
-          "invalidation": "跌破 96.6 或營收連 2 月轉負或估值回到高分位",
+          "defense_price": 94.3,
+          "invalidation": "跌破 94.3 或營收連 2 月轉負或估值回到高分位",
           "reasons": [
             "營收 YoY +69.4%，近 3 月均 +84.1%",
             "PER 落在歷史 1% 分位",
             "殖利率 0.5%"
           ],
           "sector": null,
-          "tenure_days": 2,
-          "rank_move": "↑"
+          "tenure_days": 3,
+          "rank_move": "−"
         },
         {
           "id": "9933",
           "name": "中鼎",
-          "close": 57.4,
-          "score": 87.4,
-          "confidence": 71,
-          "action_summary": "分批佈局區 57.0-57.4，跌破 52.8 停損（試單上限 10 萬）",
+          "close": 53.5,
+          "score": 88.2,
+          "confidence": 72,
+          "action_summary": "分批佈局區 53.5-57.1，跌破 49.2 停損（試單上限 10 萬）",
           "entry_zone": [
-            57.0,
-            57.4
+            53.5,
+            57.1
           ],
-          "defense_price": 52.8,
-          "invalidation": "跌破 52.8 或營收連 2 月轉負或估值回到高分位",
+          "defense_price": 49.2,
+          "invalidation": "跌破 49.2 或營收連 2 月轉負或估值回到高分位",
           "reasons": [
             "營收 YoY +20.8%，近 3 月均 +26.3%",
-            "PER 落在歷史 5% 分位",
-            "殖利率 1.7%"
+            "PER 落在歷史 4% 分位",
+            "殖利率 1.8%"
           ],
           "sector": null,
-          "tenure_days": 1,
-          "rank_move": "−"
-        },
-        {
-          "id": "1476",
-          "name": "儒鴻",
-          "close": 394.0,
-          "score": 80.1,
-          "confidence": 66,
-          "action_summary": "分批佈局區 379.0-394.0，跌破 362.5 停損（試單上限 10 萬）",
-          "entry_zone": [
-            379.0,
-            394.0
-          ],
-          "defense_price": 362.5,
-          "invalidation": "跌破 362.5 或營收連 2 月轉負或估值回到高分位",
-          "reasons": [
-            "營收 YoY +20.7%，近 3 月均 +13.2%",
-            "PER 落在歷史 10% 分位",
-            "殖利率 3.8%"
-          ],
-          "sector": null,
-          "tenure_days": 1,
+          "tenure_days": 2,
           "rank_move": "−"
         }
       ]
     },
     "roster_changes": {
       "new": [
-        "1476",
-        "2468",
-        "2471",
-        "9933"
+        "2033",
+        "2466",
+        "4174"
       ],
       "dropped": [
-        "2355",
-        "4576",
-        "6221",
-        "6505"
+        "1476",
+        "2468",
+        "2471"
       ],
-      "stay_note": null
+      "stay_note": "3701 連續 3 日留任（波段結構未變）"
     }
   }
 }
