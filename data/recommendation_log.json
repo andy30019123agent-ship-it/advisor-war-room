@@ -23563,7 +23563,7 @@
     },
     "outcome": {
       "r5": 0.0214,
-      "r20": null,
+      "r20": -0.0014,
       "r60": null,
       "hit": null,
       "hit_days": null,
@@ -27482,13 +27482,13 @@
       "per_percentile": 0.23
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0095,
       "r20": null,
       "r60": null,
       "hit": null,
       "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "max_drawdown": -0.0711,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27510,13 +27510,13 @@
       "per_percentile": 0.85
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0487,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "target",
+      "hit_days": 1,
+      "max_drawdown": -0.0817,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27538,13 +27538,13 @@
       "per_percentile": 0.51
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0518,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "target",
+      "hit_days": 1,
+      "max_drawdown": -0.0873,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27566,13 +27566,13 @@
       "per_percentile": 0.55
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0227,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 3,
+      "max_drawdown": -0.1022,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27594,13 +27594,13 @@
       "per_percentile": 0.03
     },
     "outcome": {
-      "r5": null,
+      "r5": 0.0234,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 2,
+      "max_drawdown": -0.1348,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27622,13 +27622,13 @@
       "per_percentile": 0.58
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0437,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 1,
+      "max_drawdown": -0.0995,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27650,13 +27650,13 @@
       "per_percentile": 0.54
     },
     "outcome": {
-      "r5": null,
+      "r5": 0.3448,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "target",
+      "hit_days": 1,
+      "max_drawdown": 0.0,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27678,13 +27678,13 @@
       "per_percentile": null
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.1585,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 1,
+      "max_drawdown": -0.1,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27706,13 +27706,13 @@
       "per_percentile": 0.01
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.1123,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 1,
+      "max_drawdown": -0.0944,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -27734,13 +27734,13 @@
       "per_percentile": 0.07
     },
     "outcome": {
-      "r5": null,
+      "r5": -0.0345,
       "r20": null,
       "r60": null,
-      "hit": null,
-      "hit_days": null,
-      "max_drawdown": null,
-      "ex_div_adjusted": false
+      "hit": "stop",
+      "hit_days": 2,
+      "max_drawdown": -0.1207,
+      "ex_div_adjusted": true
     }
   },
   {
@@ -28852,6 +28852,286 @@
       "tech_light": "amber",
       "chip_light": "green",
       "per_percentile": 0.07
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:40:36+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2330",
+    "name": "台積電",
+    "price": 2090.0,
+    "rating": "續抱",
+    "fair_base": 3799.5,
+    "stop": 1922.8,
+    "rr": 10.22,
+    "confidence": 60,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "red",
+      "chip_light": "amber",
+      "per_percentile": 0.21
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:40:39+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2454",
+    "name": "聯發科",
+    "price": 3610.0,
+    "rating": "觀望",
+    "fair_base": 1833.8,
+    "stop": 3165.0,
+    "rr": -3.99,
+    "confidence": 58,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "amber",
+      "tech_light": "red",
+      "chip_light": "amber",
+      "per_percentile": 0.83
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:40:42+08:00",
+    "date": "2026-12-17",
+    "stock_id": "3481",
+    "name": "群創",
+    "price": 32.0,
+    "rating": "觀望",
+    "fair_base": 34.2,
+    "stop": 27.9,
+    "rr": 0.52,
+    "confidence": 40,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "red",
+      "chip_light": "amber",
+      "per_percentile": 0.47
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:40:45+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2303",
+    "name": "聯電",
+    "price": 86.1,
+    "rating": "觀望",
+    "fair_base": 116.1,
+    "stop": 75.3,
+    "rr": 2.78,
+    "confidence": 56,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "red",
+      "chip_light": "amber",
+      "per_percentile": 0.46
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:48:59+08:00",
+    "date": "2026-12-17",
+    "stock_id": "1477",
+    "name": "聚陽",
+    "price": 297.5,
+    "rating": "試單",
+    "fair_base": 360.2,
+    "stop": 273.7,
+    "rr": 2.63,
+    "confidence": 78,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "green",
+      "chip_light": "amber",
+      "per_percentile": 0.51
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:49:03+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2355",
+    "name": "敬鵬",
+    "price": 63.4,
+    "rating": "試單",
+    "fair_base": 80.5,
+    "stop": 58.3,
+    "rr": 3.35,
+    "confidence": 82,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "green",
+      "chip_light": "amber",
+      "per_percentile": 0.52
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:49:05+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2618",
+    "name": "長榮航",
+    "price": 45.6,
+    "rating": "觀望",
+    "fair_base": 49.4,
+    "stop": 42.0,
+    "rr": 1.06,
+    "confidence": 54,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "green",
+      "chip_light": "amber",
+      "per_percentile": 0.42
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:49:08+08:00",
+    "date": "2026-12-17",
+    "stock_id": "2465",
+    "name": "麗臺",
+    "price": 102.5,
+    "rating": "試單",
+    "fair_base": 619.8,
+    "stop": 87.1,
+    "rr": 33.59,
+    "confidence": 78,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "amber",
+      "chip_light": "amber",
+      "per_percentile": 0.02
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:49:10+08:00",
+    "date": "2026-12-17",
+    "stock_id": "4916",
+    "name": "事欣科",
+    "price": 112.0,
+    "rating": "試單",
+    "fair_base": 512.5,
+    "stop": 102.9,
+    "rr": 44.01,
+    "confidence": 78,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "amber",
+      "chip_light": "amber",
+      "per_percentile": 0.05
+    },
+    "outcome": {
+      "r5": null,
+      "r20": null,
+      "r60": null,
+      "hit": null,
+      "hit_days": null,
+      "max_drawdown": null,
+      "ex_div_adjusted": false
+    }
+  },
+  {
+    "logged_at": "2026-12-17T21:50:00+08:00",
+    "date": "2026-12-17",
+    "stock_id": "9933",
+    "name": "中鼎",
+    "price": 55.4,
+    "rating": "試單",
+    "fair_base": 165.9,
+    "stop": 49.8,
+    "rr": 19.73,
+    "confidence": 82,
+    "timeframe": "swing",
+    "factors": {
+      "fund_light": "green",
+      "tech_light": "amber",
+      "chip_light": "green",
+      "per_percentile": 0.09
     },
     "outcome": {
       "r5": null,
