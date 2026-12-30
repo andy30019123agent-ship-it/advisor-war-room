@@ -1,8 +1,8 @@
 {
   "meta": {
     "schema_version": 1,
-    "data_date": "2026-11-11",
-    "generated_at": "2026-11-11T22:46:42+08:00",
+    "data_date": "2026-12-30",
+    "generated_at": "2026-12-30T22:47:55+08:00",
     "sources": [
       "FinMind",
       "yfinance"
@@ -15,62 +15,59 @@
     "is_core_holding": false
   },
   "price": {
-    "close": 521.0,
-    "change_pct": 7.53,
-    "ma20": 510.1,
-    "ma60": 481.5
+    "close": 566.0,
+    "change_pct": -1.91,
+    "ma20": 554.3,
+    "ma60": 522.7
   },
   "primary_decision": {
     "action": "試單",
     "stance": "中性偏多",
     "position_delta": "small_entry",
-    "confidence": 82,
+    "confidence": 92,
     "decided_by_layer": 4,
     "reason_codes": [
       "trend_ok",
       "fundamental_ok",
       "chips_weak",
-      "valuation_cheap",
-      "valuation_warning"
+      "valuation_fair",
+      "valuation_warning",
+      "market_bull"
     ],
     "readable_reason": "因為趨勢仍在（站上均線），所以小量試單。",
-    "risk_note": "跌破 479.3 防守位就先降波段部位",
+    "risk_note": "跌破 520.7 防守位就先降波段部位",
     "position": {
       "tier_amount": 200000.0,
       "lots": 0,
-      "odd_shares": 383
+      "odd_shares": 353
     },
-    "defense_price": 479.3,
+    "defense_price": 520.7,
     "entry_condition": {
-      "price": 547.1,
-      "condition": "現價附近整理走穩、法人止賣（原突破價過遠，已改近端觀察區間）"
+      "price": 636.0,
+      "condition": "帶量突破近20日高、法人回補"
     },
-    "reeval_date": "2026-11-18",
+    "reeval_date": "2027-01-06",
     "advice": {
       "holder": {
-        "action_text": "續抱不動，跌破 479 收盤再降一半波段部位。",
+        "action_text": "續抱不動，跌破 521 收盤再降一半波段部位。",
         "plan": [
           {
-            "trigger": "收盤跌破 479（防守價）",
+            "trigger": "收盤跌破 521（防守價）",
             "act": "賣出波段部位的 1/2"
-          },
-          {
-            "trigger": "收盤再跌破 456（MA120）",
-            "act": "波段部位全部出場"
           }
         ]
       },
       "nonholder": {
-        "action_text": "空手可等回測 MA20 510 附近止穩、法人止賣再試單 10 萬，不追高。",
+        "action_text": "空手可等回測 MA20 554 附近止穩、法人止賣再試單 10 萬，不追高。",
         "plan": [
           {
-            "trigger": "回測 MA20 510 附近止穩、法人止賣",
+            "trigger": "回測 MA20 554 附近止穩、法人止賣",
             "act": "試單 10 萬"
           }
         ]
       }
     },
-    "defense_explain": "防守價 479＝關鍵均線支撐與 -8%～-15% 停損帶取較近者（原始錨落在停損帶外、已收斂至邊界）；跌破代表波段結構破壞。"
+    "defense_explain": "防守價 521＝關鍵均線支撐與 -8%～-15% 停損帶取較近者（原始錨落在停損帶外、已收斂至邊界）；跌破代表波段結構破壞。"
   },
   "context": {
     "timeframes": {
@@ -87,53 +84,53 @@
       "mid": {
         "label": "中期 3-12 月",
         "stance": "偏多",
-        "basis": "基本面偏多＋估值便宜"
+        "basis": "基本面偏多＋估值合理"
       }
     },
     "lights": {
       "fundamental": {
         "color": "green",
         "facts": [
-          "最新營收月 2026/10",
-          "營收YoY +31.9%",
-          "近3月平均YoY +30.8%",
-          "PER 49.4"
+          "最新營收月 2026/11",
+          "營收YoY +29.8%",
+          "近3月平均YoY +30.6%",
+          "PER 53.7"
         ]
       },
       "technical": {
         "color": "green",
         "facts": [
-          "收盤 521.0",
-          "MA20 510.1",
-          "MA60 481.5",
-          "MA120 456.1"
+          "收盤 566.0",
+          "MA20 554.3",
+          "MA60 522.7",
+          "MA120 464.9"
         ]
       },
       "chips": {
         "color": "yellow",
         "facts": [
-          "近5日法人淨額(張) -1,185",
-          "連續方向天數 賣 1 天",
-          "最新日 2026-11-11"
+          "近5日法人淨額(張) 875",
+          "連續方向天數 買 2 天",
+          "最新日 2026-12-30"
         ]
       }
     },
     "valuation": {
-      "band": "便宜",
-      "base": 1086.2,
-      "bull": 1379.0,
-      "bear": 612.6,
+      "band": "合理",
+      "base": 965.6,
+      "bull": 1362.6,
+      "bear": 612.2,
       "regime": "3y",
-      "warning": "模型 Base 1086.2 與現價 521.0 偏離 108%，可能低估近期估值 regime；僅供參考，不作為減碼依據"
+      "warning": "模型 Base 965.6 與現價 566.0 偏離 71%，可能低估近期估值 regime；僅供參考，不作為減碼依據"
     },
-    "rr": 13.55
+    "rr": 8.82
   },
   "evidence": {
     "roles": [
       {
         "role": "技術面分析師",
         "support": [
-          "價量結構站上均線（MA20 510.1、MA60 481.5、MA120 456.1），波段趨勢仍偏多，回檔是找買點而非逃命。"
+          "價量結構站上均線（MA20 554.3、MA60 522.7、MA120 464.9），波段趨勢仍偏多，回檔是找買點而非逃命。"
         ],
         "oppose": [
           "若出現爆量長黑或跌破 MA20 收盤，多頭排列會鬆動，追高風險升高。"
@@ -145,10 +142,10 @@
       {
         "role": "基本面分析師",
         "support": [
-          "基本面沒惡化、成長仍在（營收YoY +31.9%），是續抱與逢低的底氣。"
+          "基本面沒惡化、成長仍在（營收YoY +29.8%），是續抱與逢低的底氣。"
         ],
         "oppose": [
-          "PER 49.4 已不便宜，好公司不等於好價格，追高要留意估值。"
+          "PER 53.7 已不便宜，好公司不等於好價格，追高要留意估值。"
         ],
         "verify": [
           "追蹤下月營收 YoY 是否維持、法說會展望有無下修。"
@@ -158,7 +155,7 @@
         "role": "籌碼面分析師",
         "support": [],
         "oppose": [
-          "法人偏空、買盤縮手（近5日法人淨額(張) -1,185），沒有大戶點火前漲勢難延續。"
+          "法人偏空、買盤縮手（近5日法人淨額(張) 875），沒有大戶點火前漲勢難延續。"
         ],
         "verify": [
           "確認外資／投信是否由賣轉買、連續買超天數能否翻正。"
@@ -179,7 +176,7 @@
       {
         "role": "魔鬼代言人",
         "support": [
-          "最強的反方：估值偏高、近5日法人淨額(張) -1,185，此時小量試單等於在派對尾聲進場，利多恐是出貨掩護。"
+          "最強的反方：估值偏高、近5日法人淨額(張) 875，此時小量試單等於在派對尾聲進場，利多恐是出貨掩護。"
         ],
         "oppose": [
           "若法人續賣、股價跌破防守價，回頭看今天的樂觀就是套牢起點。"
@@ -203,150 +200,161 @@
     ],
     "news": [
       {
-        "title": "穩懋（3105）做什麼？ EPS創 6 年新高為何還下跌？Marvell併購案牽動光通訊、低軌衛星布局重點整理 - 永豐金證券",
+        "title": "穩懋（3105）做什麼？入選矽光子國家隊、股價漲停站上均線，光通訊、低軌衛星雙軌布局重點整理｜豐雲學堂2026 年 12 月 - 永豐金證券",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxPX1JwNUVaMlhkRGdyUnUxcUZZVHVJcjNuaWFlYnpDbDd0WFN2dF9QX1pOOENwUHEzeWtCWUQ5aUsxUU5OUjVYWGdwSjVnWmo3U3I5cVpYQUtBQ3dJc3JuUlRxRVl2X3hpd0tacFo0VmhCMk43YkpDT3JRMHJYTVBVaG02UWhNYkVzRThkc0VXVzVmYlVmNENHNmplSUhmQ284dTVzSjVSTGZOUjVXT1RiR1I2bjAyVTZtVldNc3Q3RDN1U3F5ZFZ1UFFPbGgzdVNEd0lYY0xJVWJmY3FWWVNDSzBhUFNMMVBxTDVybmU3NS1lZXViLVRTTnh1c091eGRWTWJYaDMyUEwtN1RUQUhERWxsSW8wMG9YOHJvS0F0enh1aldBRVZsc3pqZUR2UjlYbFkyTWRMWV9RbkhGNEtsWFlGLTY3cmEzNko4UVRFNFR4NDNWY1l1bEdSMERodW9IdTBQdDU2N1J3aWU5SEhWZTFLRTBFLWVYb1FEWWp2SEV1cHI1MXM0YjFjMldwaVJJNHg1M0EtQk5DcVg1WHRGUktKbllWanB6c3JrWEY5Rk02OGRjNTFDdERyWS1tY2VHVHZsbkg4SWR6OFMxUzl0anRIdTBWTXpvSElhM00yNUpQYWdDSWVJRlpwQ0Nxa2NQaTNPRHRNMmw2LTlXV2lpTFIxQTR3VmxLWFEwUERVM0VQZmwybVdBSjZpYkE?oc=5",
-        "published_at": "2026-11-05T08:09:02+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxQMXg2SE82RHNKckI1UzJVaXRPQWE2NnU3VnM5SmRuSmNWc2N2T2FBNUY4bmNqb21pQ3hBVlZ3YUUtVVIyVHdaV2tMWERnN29WWmkwa0J5YmtPSjFyeU1ja1huemtVZm5WSzJoSG1QZFVKZi1rY0RBQ3c3aHlSVXZocGVBTDNyb09vM2ZmcGhTNENKelBxSXljRGNhcjc3ZzFHRWY3azIzR0RJQnNKclhxUjRWLUotQktnRzFIZi1HZ0tZMndQTk9kZU9WUm45VVZ2T1RLdDlnRGhVZ2czSHVFOGhsZm5NNnNESmdDOHdPQUwtdnd1ZEJvMmlMX2c1MEhhSjBMTG9YTlltdWVTLTJpcVU5ZDBfd1BfTkxiM2FjalRoV2lDUFJEbEEyM280STdZeHZralh4YXdVS0dKd1F0X01ROE9qVGFKQzRhbFdFRkRZRUJaR1g5R053TGxQVXJUeVRqdzZxc1dpd0VLYnhMdFhtWDBpNHRFT2JIN19YWmRPSk1Ga256V1gxdlFLa1NKU1RUT21MZHd3Yko3LWVBRVNjMDVQTFhpSVhBNDVQbTdyWVlBLW5lYlY3cXRhaUM1UktJREJLY3RRTjZ1S1JKR0E2bm9TVkVOalN1WlQ1UTZSeGo0ZktLSzZOVTlFNWc1OGVfZ05tMm5naFp6SEkxNlFzZXVGc1NmRWM0Y3dQVy1abi1fWjBqNjZnQ2lQQ1c0ZEcxclVwMDJDQmd0UjE1SjlyU2IwOGhyaGdN?oc=5",
+        "published_at": "2026-12-29T06:33:41+00:00"
       },
       {
-        "title": "焦點股》穩懋：Q3獲利亮眼 法人上調目標價 - 自由財經",
+        "title": "又有韭菜翻車！穩懋、華星光爆違約交割2560萬元 穩懋今年第5度上榜 - Yahoo股市",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1VVRROXltdHRqWGVPNGU0MWpPT21vOHY0TFhHWFFhaC1ES0pXZmNVZlJHSDBTeTBnQWtIV01YRXNYS0s5blFqb1VZenVVUXZkLThkUm9DRVNiaFJTRUNF0gFkQVVfeXFMUGZmNDRIX1RjMzdqNWdtM3RxcnRQbDFjWnAwcVRDdzBXZ294cm40UWdpWFRiY0VGOE51LUdjY2xPeGJiOXJvaU9wdmgxOXZtbFRFWDBZQllSVVJad3htazJhNU1jSQ?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxORjdOWTYwTWNVczlrN2RqQ09WS2ZHcmdfZERXZ2FnUWpXMTU0a0VJTWJIUXRZdnd4a3lpNlA4bldjTVRZVmJsYmVXeUhrMTRXUFpYNDIyY2ZnM1RtOTJsNms3eTJnMkJaaExwaFJLZDhJamRoY2wtTmNONGIzQnIzcVhfR3hTa1lmRVg5ZnFnN01lT0ctelFoWTF5YV9XRHB6TlVkdkVmRFVGdWtLTnpvWFg5eUlvZkRoVVhHSFJtY0lUdmNtTVJPS3hlNUNhZks1eldJQ281V1lZQnV0YmRXel95WVJkckJNdHJ3MFVRZnFsdlF4aF9lYnU5dmkwdkk2TGo3ZEJXYVRnQThVdzg0OFdhaWhSeWZWZUxLWnhuY1ZNVFJPUDJ2ZHpfQVJCZUt3b3JYZ1FnUFRoVlVKMTlLcVFrX2xFTGRTdWdWZXdMb3JMVUFmNjl0cDFFb0hjbVVoa3BCelNRa2Y3c0EzZGFLS0xPR2EzQXZQVzI2QTBCQUVMRGN0NmpJa3RoUmRhTFlqeDFYNXNDVVUyUHRFQ2ZvYWRLQ1BLR2VvNTRuMDE1c19lVlk?oc=5",
+        "published_at": "2026-12-28T10:35:20+00:00"
       },
       {
-        "title": "【09:00 即時新聞】穩懋(3105)亮燈漲停 法說後買盤急攻 - CMoney投資網誌",
+        "title": "穩懋光通訊占比提升- 日報 - 工商時報",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWpZbHVLUHQ2Yno1Mk9tTEZfWlhTa2Z3TnEtRG4wbHU4RVQtQ09VYWppQzQ3enhEaWhNd0drN25CMDBNbTBOWTdWLXBWZlRybE93bjBiTzd5NXBYczBwd3B6clJkdmJfNVpoRlZsRVZyUEFHcTI0OXRCbUdEVjMtRWVhcndFS1NHTVZsOVhn?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zd0VKN3JwMUNRRjN3V2YxX2djU05BNUNZTGdVSFQ0Wm04VUFyOW9SMmRTZ3poN3RabGhRQmNNbGt5cm5ncGpTOVl4TE5idk1EY0hLLUFZMTluSXB5T2o0?oc=5",
+        "published_at": "2026-12-17T08:00:00+00:00"
       },
       {
-        "title": "穩懋又爆違約交割！7券商通報2218萬元 今年已第三次累計逾2.55億元 - Yahoo股市",
+        "title": "【即時新聞】晶片禁令掀轉單潮！穩懋逼近漲停，這「4檔概念股」大戶爆量卡位！ - CMoney投資網誌",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPVldMdnRGRHdJOWQ3cmNsQ0tHdTNPY3JkcHBGalVUWXozRy1NTFBxWVQzWTVFWEpnMXdXYnpET1gxT0lpdjRuMWh5MERMc0RQV1ZaV2VaTVoycjZ4S3hJNVhVVk02bHdRVlpvUEtYZy05WTFWOTg0akhDSjBOb3lMYXNqY3pYMk9PMFVqcXJSNjlpZ2JpZ1hGRXNsaXctNlNZelVWUWstTnNva3lnN1Q0SFMyRmZFTGZpLS10cUx1a09MRFg1R0hkbXE1bkxjRnpFSXVvWXB3cm1HdElvY010THRtUnppdXZfMUd6T195aERhV3g4WFBKSmJOZU53ZEdKbHRuaWhUMFRXUG0ybHFYRVFMbzlyTWRLN1dyR0RIYXhFdmoxUXZTNVFENk5kd1NQU0I2ckJuSUo3d3B0VWR2cUNTVWNqa2NUWjBhZlozWmNyeklzbGYtTzAzWjVtcGRGa1p0SnZaX3N1SE9YWnJld0lXVzBTY0xCX01fN2pCQ0FxRHlpMGRiaTJTY0YxZV9LZ1hscnpLcFJ2NWJaVVlz?oc=5",
-        "published_at": "2026-11-05T10:33:30+00:00"
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNekZ5Z2plczMtS3BpbWN1T1BuWGtOc2haRk5GWjM3dkpIeGZ4UHRwTXlybVEyeDI1V1lMRXhnNldlZDdfcmNubF9iVDFtYkc3OF83dTE1cGc2VUZZNFpkeTY2M3RHYXhvWi0yMm16a1lJWXkzRHlyazY1SV9oMDhNWEhkQUJvbWZfOWhGMmhOS1Y?oc=5",
+        "published_at": "2026-12-29T03:02:45+00:00"
       },
       {
-        "title": "兩大應用需求強勁 穩懋樂看Q4 - 工商時報",
+        "title": "焦點股》穩懋：衛星與光通訊雙題材 強攻漲停 - 自由財經",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CbUxuTmZUNTM0a1lWVGt1SmNuVzlrRzlQTE43UUlTM1FvR2VHQW4xWS1SMUVIcndvcnh2NjdhN2dRSXZvLVBMYmtMMWxvQzJ3YXdrWHhkbWs1TlpXNlY0?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVnoweG40UDVwZmR4TUp4Uk1LOFZHb21RQkh3WFc4RWRkSC1lYTBUZk1Mbng2ajltODhJVGxfTDVZeGg0c2ZHQmtjSzFEaVo3SnZrZTJYT0dFdWdFTU5v0gFkQVVfeXFMT2tQUFdqak5zRWZnOWlFTlNoLXJTVVpTZXZrNHMzXy1BNmZORkVZMmhZRHZ0NzNaTjJidDJPU2lDd3dsNHpHUjB0T2dSOG5WTkZ0RmR1OTRZS2pySzRQNEd0ZDRMdw?oc=5",
+        "published_at": "2026-12-17T08:00:00+00:00"
       },
       {
-        "title": "〈焦點股〉Q3財報亮眼 穩懋連2日亮燈攻上漲停板 - 鉅亨網",
+        "title": "外資終結連賣轉買+投信連3買 穩懋季底有望啟動作帳行情 - 鉅亨網",
         "source": "Google News",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yM0JHcDY5SzJRVlk1MWdybW1XY1Z0Q0VOQXlQQ2cxeVpJaXNfTzgwdmhPblF1NHNfYm9JbDlyVWN0b0lLZlJZWUZTbk9kS0U?oc=5",
-        "published_at": "2026-10-29T07:00:00+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TQ2lKdHM2cmFTYlV5RG9vNXl1blNLVndUYjJQWU9ZNjdEdldocEhXa0Y1UFFWUDYyWDhsY3M5TG5GVFJwVC1PdU9TSlE2RGM?oc=5",
+        "published_at": "2026-12-20T08:00:00+00:00"
       }
     ],
     "events": []
   },
   "track": [
     {
-      "date": "2026-11-11",
+      "date": "2026-12-30",
       "action": "試單",
-      "price_at_rec": 521.0,
+      "price_at_rec": 566.0,
       "outcome": {
         "r5": null,
         "r20": null,
         "r60": null
       },
       "status": "pending"
+    },
+    {
+      "date": "2026-11-11",
+      "action": "試單",
+      "price_at_rec": 521.0,
+      "outcome": {
+        "r5": -0.0979,
+        "r20": null,
+        "r60": null
+      },
+      "status": "done"
     }
   ],
   "forecast": {
     "method": "monte_carlo_gbm",
     "n_paths": 2000,
-    "vol_annualized": 1.0733,
-    "as_of": "2026-11-11",
+    "vol_annualized": 1.0489,
+    "as_of": "2026-12-30",
     "history": [
       {
         "d": -63,
-        "close": 366.0
+        "close": 502.0
       },
       {
         "d": -60,
-        "close": 400.0
+        "close": 538.0
       },
       {
         "d": -57,
-        "close": 398.0
+        "close": 592.0
       },
       {
         "d": -54,
-        "close": 379.0
+        "close": 580.0
       },
       {
         "d": -51,
-        "close": 379.0
+        "close": 502.0
       },
       {
         "d": -48,
-        "close": 439.0
+        "close": 475.0
       },
       {
         "d": -45,
-        "close": 469.5
+        "close": 491.0
       },
       {
         "d": -42,
-        "close": 450.5
+        "close": 578.0
       },
       {
         "d": -39,
-        "close": 461.5
+        "close": 501.0
       },
       {
         "d": -36,
-        "close": 454.0
+        "close": 446.5
       },
       {
         "d": -33,
-        "close": 500.0
+        "close": 517.0
       },
       {
         "d": -30,
-        "close": 497.0
+        "close": 481.0
       },
       {
         "d": -27,
-        "close": 542.0
+        "close": 381.0
       },
       {
         "d": -24,
-        "close": 615.0
+        "close": 404.5
       },
       {
         "d": -21,
-        "close": 581.0
+        "close": 488.5
       },
       {
         "d": -18,
-        "close": 557.0
+        "close": 612.0
       },
       {
         "d": -15,
-        "close": 482.0
+        "close": 578.0
       },
       {
         "d": -12,
-        "close": 486.0
+        "close": 509.0
       },
       {
         "d": -9,
-        "close": 594.0
+        "close": 532.0
       },
       {
         "d": -6,
-        "close": 530.0
+        "close": 579.0
       },
       {
         "d": -3,
-        "close": 406.0
+        "close": 537.0
       },
       {
         "d": 0,
-        "close": 521.0
+        "close": 566.0
       }
     ],
     "horizons": {
@@ -355,72 +363,72 @@
         "bands": [
           {
             "d": 0,
-            "p10": 521.0,
-            "p25": 521.0,
-            "p50": 521.0,
-            "p75": 521.0,
-            "p90": 521.0
+            "p10": 566.0,
+            "p25": 566.0,
+            "p50": 566.0,
+            "p75": 566.0,
+            "p90": 566.0
           },
           {
             "d": 3,
-            "p10": 445.1,
-            "p25": 477.29,
-            "p50": 517.26,
-            "p75": 559.57,
-            "p90": 600.86
+            "p10": 489.23,
+            "p25": 521.93,
+            "p50": 560.73,
+            "p75": 606.93,
+            "p90": 653.59
           },
           {
             "d": 6,
-            "p10": 414.76,
-            "p25": 458.17,
-            "p50": 511.5,
-            "p75": 570.05,
-            "p90": 626.8
+            "p10": 454.76,
+            "p25": 500.61,
+            "p50": 557.65,
+            "p75": 624.38,
+            "p90": 687.58
           },
           {
             "d": 9,
-            "p10": 388.31,
-            "p25": 440.07,
-            "p50": 507.02,
-            "p75": 576.72,
-            "p90": 656.2
+            "p10": 425.83,
+            "p25": 484.82,
+            "p50": 554.81,
+            "p75": 635.46,
+            "p90": 709.44
           },
           {
             "d": 12,
-            "p10": 371.83,
-            "p25": 430.26,
-            "p50": 503.51,
-            "p75": 586.32,
-            "p90": 672.95
+            "p10": 412.89,
+            "p25": 472.71,
+            "p50": 552.74,
+            "p75": 648.08,
+            "p90": 729.2
           },
           {
             "d": 15,
-            "p10": 359.79,
-            "p25": 419.65,
-            "p50": 499.66,
-            "p75": 594.12,
-            "p90": 690.84
+            "p10": 392.88,
+            "p25": 465.39,
+            "p50": 546.09,
+            "p75": 652.17,
+            "p90": 762.84
           },
           {
             "d": 18,
-            "p10": 346.04,
-            "p25": 407.74,
-            "p50": 492.67,
-            "p75": 598.26,
-            "p90": 706.8
+            "p10": 381.81,
+            "p25": 452.27,
+            "p50": 547.82,
+            "p75": 664.72,
+            "p90": 787.72
           },
           {
             "d": 21,
-            "p10": 330.61,
-            "p25": 401.25,
-            "p50": 489.06,
-            "p75": 599.2,
-            "p90": 722.32
+            "p10": 366.08,
+            "p25": 445.62,
+            "p50": 549.86,
+            "p75": 669.8,
+            "p90": 802.11
           }
         ],
         "prob_range_70": [
-          356.79,
-          672.26
+          396.34,
+          747.08
         ]
       },
       "m3": {
@@ -428,184 +436,184 @@
         "bands": [
           {
             "d": 0,
-            "p10": 521.0,
-            "p25": 521.0,
-            "p50": 521.0,
-            "p75": 521.0,
-            "p90": 521.0
+            "p10": 566.0,
+            "p25": 566.0,
+            "p50": 566.0,
+            "p75": 566.0,
+            "p90": 566.0
           },
           {
             "d": 3,
-            "p10": 445.1,
-            "p25": 477.29,
-            "p50": 517.26,
-            "p75": 559.57,
-            "p90": 600.86
+            "p10": 489.23,
+            "p25": 521.93,
+            "p50": 560.73,
+            "p75": 606.93,
+            "p90": 653.59
           },
           {
             "d": 6,
-            "p10": 414.76,
-            "p25": 458.17,
-            "p50": 511.5,
-            "p75": 570.05,
-            "p90": 626.8
+            "p10": 454.76,
+            "p25": 500.61,
+            "p50": 557.65,
+            "p75": 624.38,
+            "p90": 687.58
           },
           {
             "d": 9,
-            "p10": 388.31,
-            "p25": 440.07,
-            "p50": 507.02,
-            "p75": 576.72,
-            "p90": 656.2
+            "p10": 425.83,
+            "p25": 484.82,
+            "p50": 554.81,
+            "p75": 635.46,
+            "p90": 709.44
           },
           {
             "d": 12,
-            "p10": 371.83,
-            "p25": 430.26,
-            "p50": 503.51,
-            "p75": 586.32,
-            "p90": 672.95
+            "p10": 412.89,
+            "p25": 472.71,
+            "p50": 552.74,
+            "p75": 648.08,
+            "p90": 729.2
           },
           {
             "d": 15,
-            "p10": 359.79,
-            "p25": 419.65,
-            "p50": 499.66,
-            "p75": 594.12,
-            "p90": 690.84
+            "p10": 392.88,
+            "p25": 465.39,
+            "p50": 546.09,
+            "p75": 652.17,
+            "p90": 762.84
           },
           {
             "d": 18,
-            "p10": 346.04,
-            "p25": 407.74,
-            "p50": 492.67,
-            "p75": 598.26,
-            "p90": 706.8
+            "p10": 381.81,
+            "p25": 452.27,
+            "p50": 547.82,
+            "p75": 664.72,
+            "p90": 787.72
           },
           {
             "d": 21,
-            "p10": 330.61,
-            "p25": 401.25,
-            "p50": 489.06,
-            "p75": 599.2,
-            "p90": 722.32
+            "p10": 366.08,
+            "p25": 445.62,
+            "p50": 549.86,
+            "p75": 669.8,
+            "p90": 802.11
           },
           {
             "d": 24,
-            "p10": 323.38,
-            "p25": 393.03,
-            "p50": 485.66,
-            "p75": 607.31,
-            "p90": 728.76
+            "p10": 356.11,
+            "p25": 431.31,
+            "p50": 539.77,
+            "p75": 675.08,
+            "p90": 821.82
           },
           {
             "d": 27,
-            "p10": 307.56,
-            "p25": 384.21,
-            "p50": 483.47,
-            "p75": 616.84,
-            "p90": 750.78
+            "p10": 339.48,
+            "p25": 422.47,
+            "p50": 536.69,
+            "p75": 682.69,
+            "p90": 832.5
           },
           {
             "d": 30,
-            "p10": 300.92,
-            "p25": 380.08,
-            "p50": 481.54,
-            "p75": 615.15,
-            "p90": 757.36
+            "p10": 334.88,
+            "p25": 411.0,
+            "p50": 527.7,
+            "p75": 689.66,
+            "p90": 851.85
           },
           {
             "d": 33,
-            "p10": 293.57,
-            "p25": 374.71,
-            "p50": 482.4,
-            "p75": 624.39,
-            "p90": 774.67
+            "p10": 329.76,
+            "p25": 404.55,
+            "p50": 522.35,
+            "p75": 685.01,
+            "p90": 850.04
           },
           {
             "d": 36,
-            "p10": 283.05,
-            "p25": 362.38,
-            "p50": 474.18,
-            "p75": 616.72,
-            "p90": 796.11
+            "p10": 317.53,
+            "p25": 394.63,
+            "p50": 520.99,
+            "p75": 685.5,
+            "p90": 871.84
           },
           {
             "d": 39,
-            "p10": 272.12,
-            "p25": 356.4,
-            "p50": 472.06,
-            "p75": 615.6,
-            "p90": 798.22
+            "p10": 308.64,
+            "p25": 385.91,
+            "p50": 513.77,
+            "p75": 688.41,
+            "p90": 885.3
           },
           {
             "d": 42,
-            "p10": 266.65,
-            "p25": 350.26,
-            "p50": 466.09,
-            "p75": 613.59,
-            "p90": 806.51
+            "p10": 303.77,
+            "p25": 388.02,
+            "p50": 514.08,
+            "p75": 683.75,
+            "p90": 902.59
           },
           {
             "d": 45,
-            "p10": 256.58,
-            "p25": 342.1,
-            "p50": 463.22,
-            "p75": 621.31,
-            "p90": 824.35
+            "p10": 293.57,
+            "p25": 378.78,
+            "p50": 511.2,
+            "p75": 690.69,
+            "p90": 924.22
           },
           {
             "d": 48,
-            "p10": 251.28,
-            "p25": 337.18,
-            "p50": 458.66,
-            "p75": 626.78,
-            "p90": 825.28
+            "p10": 286.61,
+            "p25": 372.96,
+            "p50": 506.88,
+            "p75": 699.18,
+            "p90": 927.66
           },
           {
             "d": 51,
-            "p10": 245.76,
-            "p25": 330.54,
-            "p50": 449.4,
-            "p75": 631.33,
-            "p90": 826.24
+            "p10": 279.12,
+            "p25": 368.69,
+            "p50": 497.35,
+            "p75": 710.69,
+            "p90": 935.92
           },
           {
             "d": 54,
-            "p10": 245.96,
-            "p25": 325.38,
-            "p50": 447.38,
-            "p75": 627.42,
-            "p90": 829.8
+            "p10": 270.02,
+            "p25": 362.01,
+            "p50": 499.27,
+            "p75": 696.07,
+            "p90": 952.48
           },
           {
             "d": 57,
-            "p10": 243.36,
-            "p25": 321.25,
-            "p50": 445.32,
-            "p75": 635.95,
-            "p90": 855.88
+            "p10": 261.01,
+            "p25": 358.32,
+            "p50": 496.88,
+            "p75": 696.55,
+            "p90": 967.57
           },
           {
             "d": 60,
-            "p10": 234.28,
-            "p25": 315.94,
-            "p50": 446.17,
-            "p75": 633.99,
-            "p90": 869.64
+            "p10": 255.36,
+            "p25": 353.0,
+            "p50": 497.72,
+            "p75": 707.09,
+            "p90": 957.88
           },
           {
             "d": 63,
-            "p10": 230.11,
-            "p25": 307.5,
-            "p50": 446.6,
-            "p75": 633.41,
-            "p90": 867.82
+            "p10": 252.93,
+            "p25": 348.49,
+            "p50": 493.97,
+            "p75": 715.8,
+            "p90": 988.3
           }
         ],
         "prob_range_70": [
-          257.46,
-          768.26
+          289.84,
+          864.55
         ]
       },
       "m6": {
@@ -613,358 +621,358 @@
         "bands": [
           {
             "d": 0,
-            "p10": 521.0,
-            "p25": 521.0,
-            "p50": 521.0,
-            "p75": 521.0,
-            "p90": 521.0
+            "p10": 566.0,
+            "p25": 566.0,
+            "p50": 566.0,
+            "p75": 566.0,
+            "p90": 566.0
           },
           {
             "d": 3,
-            "p10": 445.1,
-            "p25": 477.29,
-            "p50": 517.26,
-            "p75": 559.57,
-            "p90": 600.86
+            "p10": 489.23,
+            "p25": 521.93,
+            "p50": 560.73,
+            "p75": 606.93,
+            "p90": 653.59
           },
           {
             "d": 6,
-            "p10": 414.76,
-            "p25": 458.17,
-            "p50": 511.5,
-            "p75": 570.05,
-            "p90": 626.8
+            "p10": 454.76,
+            "p25": 500.61,
+            "p50": 557.65,
+            "p75": 624.38,
+            "p90": 687.58
           },
           {
             "d": 9,
-            "p10": 388.31,
-            "p25": 440.07,
-            "p50": 507.02,
-            "p75": 576.72,
-            "p90": 656.2
+            "p10": 425.83,
+            "p25": 484.82,
+            "p50": 554.81,
+            "p75": 635.46,
+            "p90": 709.44
           },
           {
             "d": 12,
-            "p10": 371.83,
-            "p25": 430.26,
-            "p50": 503.51,
-            "p75": 586.32,
-            "p90": 672.95
+            "p10": 412.89,
+            "p25": 472.71,
+            "p50": 552.74,
+            "p75": 648.08,
+            "p90": 729.2
           },
           {
             "d": 15,
-            "p10": 359.79,
-            "p25": 419.65,
-            "p50": 499.66,
-            "p75": 594.12,
-            "p90": 690.84
+            "p10": 392.88,
+            "p25": 465.39,
+            "p50": 546.09,
+            "p75": 652.17,
+            "p90": 762.84
           },
           {
             "d": 18,
-            "p10": 346.04,
-            "p25": 407.74,
-            "p50": 492.67,
-            "p75": 598.26,
-            "p90": 706.8
+            "p10": 381.81,
+            "p25": 452.27,
+            "p50": 547.82,
+            "p75": 664.72,
+            "p90": 787.72
           },
           {
             "d": 21,
-            "p10": 330.61,
-            "p25": 401.25,
-            "p50": 489.06,
-            "p75": 599.2,
-            "p90": 722.32
+            "p10": 366.08,
+            "p25": 445.62,
+            "p50": 549.86,
+            "p75": 669.8,
+            "p90": 802.11
           },
           {
             "d": 24,
-            "p10": 323.38,
-            "p25": 393.03,
-            "p50": 485.66,
-            "p75": 607.31,
-            "p90": 728.76
+            "p10": 356.11,
+            "p25": 431.31,
+            "p50": 539.77,
+            "p75": 675.08,
+            "p90": 821.82
           },
           {
             "d": 27,
-            "p10": 307.56,
-            "p25": 384.21,
-            "p50": 483.47,
-            "p75": 616.84,
-            "p90": 750.78
+            "p10": 339.48,
+            "p25": 422.47,
+            "p50": 536.69,
+            "p75": 682.69,
+            "p90": 832.5
           },
           {
             "d": 30,
-            "p10": 300.92,
-            "p25": 380.08,
-            "p50": 481.54,
-            "p75": 615.15,
-            "p90": 757.36
+            "p10": 334.88,
+            "p25": 411.0,
+            "p50": 527.7,
+            "p75": 689.66,
+            "p90": 851.85
           },
           {
             "d": 33,
-            "p10": 293.57,
-            "p25": 374.71,
-            "p50": 482.4,
-            "p75": 624.39,
-            "p90": 774.67
+            "p10": 329.76,
+            "p25": 404.55,
+            "p50": 522.35,
+            "p75": 685.01,
+            "p90": 850.04
           },
           {
             "d": 36,
-            "p10": 283.05,
-            "p25": 362.38,
-            "p50": 474.18,
-            "p75": 616.72,
-            "p90": 796.11
+            "p10": 317.53,
+            "p25": 394.63,
+            "p50": 520.99,
+            "p75": 685.5,
+            "p90": 871.84
           },
           {
             "d": 39,
-            "p10": 272.12,
-            "p25": 356.4,
-            "p50": 472.06,
-            "p75": 615.6,
-            "p90": 798.22
+            "p10": 308.64,
+            "p25": 385.91,
+            "p50": 513.77,
+            "p75": 688.41,
+            "p90": 885.3
           },
           {
             "d": 42,
-            "p10": 266.65,
-            "p25": 350.26,
-            "p50": 466.09,
-            "p75": 613.59,
-            "p90": 806.51
+            "p10": 303.77,
+            "p25": 388.02,
+            "p50": 514.08,
+            "p75": 683.75,
+            "p90": 902.59
           },
           {
             "d": 45,
-            "p10": 256.58,
-            "p25": 342.1,
-            "p50": 463.22,
-            "p75": 621.31,
-            "p90": 824.35
+            "p10": 293.57,
+            "p25": 378.78,
+            "p50": 511.2,
+            "p75": 690.69,
+            "p90": 924.22
           },
           {
             "d": 48,
-            "p10": 251.28,
-            "p25": 337.18,
-            "p50": 458.66,
-            "p75": 626.78,
-            "p90": 825.28
+            "p10": 286.61,
+            "p25": 372.96,
+            "p50": 506.88,
+            "p75": 699.18,
+            "p90": 927.66
           },
           {
             "d": 51,
-            "p10": 245.76,
-            "p25": 330.54,
-            "p50": 449.4,
-            "p75": 631.33,
-            "p90": 826.24
+            "p10": 279.12,
+            "p25": 368.69,
+            "p50": 497.35,
+            "p75": 710.69,
+            "p90": 935.92
           },
           {
             "d": 54,
-            "p10": 245.96,
-            "p25": 325.38,
-            "p50": 447.38,
-            "p75": 627.42,
-            "p90": 829.8
+            "p10": 270.02,
+            "p25": 362.01,
+            "p50": 499.27,
+            "p75": 696.07,
+            "p90": 952.48
           },
           {
             "d": 57,
-            "p10": 243.36,
-            "p25": 321.25,
-            "p50": 445.32,
-            "p75": 635.95,
-            "p90": 855.88
+            "p10": 261.01,
+            "p25": 358.32,
+            "p50": 496.88,
+            "p75": 696.55,
+            "p90": 967.57
           },
           {
             "d": 60,
-            "p10": 234.28,
-            "p25": 315.94,
-            "p50": 446.17,
-            "p75": 633.99,
-            "p90": 869.64
+            "p10": 255.36,
+            "p25": 353.0,
+            "p50": 497.72,
+            "p75": 707.09,
+            "p90": 957.88
           },
           {
             "d": 63,
-            "p10": 230.11,
-            "p25": 307.5,
-            "p50": 446.6,
-            "p75": 633.41,
-            "p90": 867.82
+            "p10": 252.93,
+            "p25": 348.49,
+            "p50": 493.97,
+            "p75": 715.8,
+            "p90": 988.3
           },
           {
             "d": 66,
-            "p10": 224.61,
-            "p25": 298.61,
-            "p50": 443.03,
-            "p75": 641.39,
-            "p90": 872.05
+            "p10": 247.01,
+            "p25": 342.68,
+            "p50": 491.52,
+            "p75": 710.33,
+            "p90": 991.68
           },
           {
             "d": 69,
-            "p10": 219.58,
-            "p25": 298.79,
-            "p50": 434.3,
-            "p75": 634.86,
-            "p90": 879.49
+            "p10": 246.28,
+            "p25": 345.94,
+            "p50": 493.96,
+            "p75": 717.18,
+            "p90": 1013.91
           },
           {
             "d": 72,
-            "p10": 213.89,
-            "p25": 294.63,
-            "p50": 428.49,
-            "p75": 641.13,
-            "p90": 892.31
+            "p10": 236.5,
+            "p25": 334.74,
+            "p50": 486.13,
+            "p75": 714.13,
+            "p90": 1023.84
           },
           {
             "d": 75,
-            "p10": 205.3,
-            "p25": 289.55,
-            "p50": 434.89,
-            "p75": 638.04,
-            "p90": 886.28
+            "p10": 226.89,
+            "p25": 333.11,
+            "p50": 482.33,
+            "p75": 716.39,
+            "p90": 1016.98
           },
           {
             "d": 78,
-            "p10": 201.9,
-            "p25": 287.05,
-            "p50": 428.93,
-            "p75": 630.75,
-            "p90": 888.57
+            "p10": 227.33,
+            "p25": 325.34,
+            "p50": 478.14,
+            "p75": 712.27,
+            "p90": 1022.36
           },
           {
             "d": 81,
-            "p10": 199.18,
-            "p25": 282.96,
-            "p50": 426.69,
-            "p75": 635.97,
-            "p90": 916.15
+            "p10": 221.96,
+            "p25": 322.15,
+            "p50": 479.2,
+            "p75": 716.32,
+            "p90": 1028.44
           },
           {
             "d": 84,
-            "p10": 193.31,
-            "p25": 278.95,
-            "p50": 419.52,
-            "p75": 634.61,
-            "p90": 926.32
+            "p10": 219.74,
+            "p25": 316.06,
+            "p50": 474.09,
+            "p75": 712.2,
+            "p90": 1059.64
           },
           {
             "d": 87,
-            "p10": 186.82,
-            "p25": 269.39,
-            "p50": 419.16,
-            "p75": 635.47,
-            "p90": 955.77
+            "p10": 214.49,
+            "p25": 309.57,
+            "p50": 470.12,
+            "p75": 711.68,
+            "p90": 1082.69
           },
           {
             "d": 90,
-            "p10": 183.2,
-            "p25": 267.36,
-            "p50": 415.03,
-            "p75": 635.93,
-            "p90": 939.66
+            "p10": 208.49,
+            "p25": 304.2,
+            "p50": 475.29,
+            "p75": 711.15,
+            "p90": 1058.37
           },
           {
             "d": 93,
-            "p10": 177.91,
-            "p25": 262.0,
-            "p50": 410.08,
-            "p75": 640.47,
-            "p90": 934.23
+            "p10": 204.36,
+            "p25": 298.85,
+            "p50": 465.98,
+            "p75": 706.52,
+            "p90": 1061.16
           },
           {
             "d": 96,
-            "p10": 175.14,
-            "p25": 256.93,
-            "p50": 409.91,
-            "p75": 630.77,
-            "p90": 959.01
+            "p10": 196.92,
+            "p25": 295.44,
+            "p50": 466.42,
+            "p75": 715.73,
+            "p90": 1098.86
           },
           {
             "d": 99,
-            "p10": 170.9,
-            "p25": 251.67,
-            "p50": 403.83,
-            "p75": 629.27,
-            "p90": 969.32
+            "p10": 191.45,
+            "p25": 289.6,
+            "p50": 456.42,
+            "p75": 710.78,
+            "p90": 1094.17
           },
           {
             "d": 102,
-            "p10": 167.9,
-            "p25": 249.05,
-            "p50": 400.64,
-            "p75": 630.05,
-            "p90": 966.02
+            "p10": 190.63,
+            "p25": 287.3,
+            "p50": 446.85,
+            "p75": 706.86,
+            "p90": 1108.11
           },
           {
             "d": 105,
-            "p10": 166.99,
-            "p25": 246.96,
-            "p50": 402.51,
-            "p75": 630.17,
-            "p90": 951.92
+            "p10": 185.47,
+            "p25": 285.49,
+            "p50": 451.85,
+            "p75": 710.14,
+            "p90": 1092.8
           },
           {
             "d": 108,
-            "p10": 162.55,
-            "p25": 245.83,
-            "p50": 407.33,
-            "p75": 632.12,
-            "p90": 948.66
+            "p10": 177.4,
+            "p25": 280.47,
+            "p50": 445.19,
+            "p75": 710.68,
+            "p90": 1112.91
           },
           {
             "d": 111,
-            "p10": 158.58,
-            "p25": 242.14,
-            "p50": 400.09,
-            "p75": 634.8,
-            "p90": 984.02
+            "p10": 175.03,
+            "p25": 277.98,
+            "p50": 439.52,
+            "p75": 709.89,
+            "p90": 1118.18
           },
           {
             "d": 114,
-            "p10": 156.76,
-            "p25": 237.12,
-            "p50": 399.46,
-            "p75": 642.59,
-            "p90": 1006.18
+            "p10": 171.66,
+            "p25": 272.6,
+            "p50": 448.09,
+            "p75": 726.74,
+            "p90": 1120.64
           },
           {
             "d": 117,
-            "p10": 149.51,
-            "p25": 233.82,
-            "p50": 389.44,
-            "p75": 633.48,
-            "p90": 1013.98
+            "p10": 171.42,
+            "p25": 268.8,
+            "p50": 439.79,
+            "p75": 734.8,
+            "p90": 1145.08
           },
           {
             "d": 120,
-            "p10": 150.29,
-            "p25": 230.33,
-            "p50": 392.64,
-            "p75": 636.11,
-            "p90": 1009.98
+            "p10": 167.8,
+            "p25": 265.5,
+            "p50": 433.09,
+            "p75": 729.09,
+            "p90": 1146.62
           },
           {
             "d": 123,
-            "p10": 148.93,
-            "p25": 228.05,
-            "p50": 385.5,
-            "p75": 633.42,
-            "p90": 1017.21
+            "p10": 166.14,
+            "p25": 261.41,
+            "p50": 434.32,
+            "p75": 735.44,
+            "p90": 1128.58
           },
           {
             "d": 126,
-            "p10": 144.99,
-            "p25": 227.15,
-            "p50": 387.05,
-            "p75": 637.27,
-            "p90": 1040.78
+            "p10": 161.45,
+            "p25": 260.58,
+            "p50": 429.15,
+            "p75": 719.79,
+            "p90": 1146.02
           }
         ],
         "prob_range_70": [
-          171.86,
-          840.79
+          193.34,
+          949.75
         ]
       }
     },
     "week_range_70": [
-      441.23,
-      598.97
+      481.85,
+      653.52
     ],
     "scenarios": {
       "bear": null,
@@ -973,7 +981,7 @@
     },
     "event_markers": [],
     "accuracy": {
-      "n_evaluated": 0,
+      "n_evaluated": 2,
       "hit_rate_70": null,
       "note": "樣本累積中：每天記錄預估區間，5 日後開始回填驗證"
     },
@@ -984,45 +992,43 @@
     "horizon": "1-4 週",
     "key_levels": {
       "supports": [
-        510.1,
-        481.5,
-        456.1
+        554.3,
+        522.7,
+        464.9
       ],
       "resistances": [
-        547.1,
-        604.0
+        636.0
       ]
     },
     "scenarios": [
       {
         "id": "bull",
-        "trigger": "收盤站上 547（進場錨）且法人連 2 日買超",
+        "trigger": "收盤站上 636（近20日高）且法人連 2 日買超",
         "price_path": [
-          521.0,
-          547.1,
-          604.0
+          566.0,
+          636.0
         ],
-        "price_path_text": "521 → 挑戰 547（進場錨）→ 突破後上看 604（近20日高）",
-        "narrative": "站上進場錨且法人買盤延續，才是轉強訊號。站不穩前仍以區間對待，不追高。",
-        "invalidation": "站上 547 後量縮不過，本劇本失效，切換劇本二。",
+        "price_path_text": "566 → 挑戰 636（近20日高），站穩後再觀察下一關卡（近端無明確次一壓力）",
+        "narrative": "站上近20日高且法人買盤延續，才是轉強訊號。站不穩前仍以區間對待，不追高。",
+        "invalidation": "站上 636 後量縮不過，本劇本失效，切換劇本二。",
         "action": {
           "stance": "small_entry",
-          "text": "站上壓力且量能／籌碼配合，可小量試單"
+          "text": "站上壓力可先小量試單，不重壓"
         },
         "probability_pct": 37,
-        "title": "劇本一・站上進場錨"
+        "title": "劇本一・站上近20日高"
       },
       {
         "id": "base",
-        "trigger": "收盤守住 510（MA20）",
+        "trigger": "收盤守住 554（MA20）",
         "price_path": [
-          521.0,
-          510.1,
-          547.1
+          566.0,
+          554.3,
+          636.0
         ],
-        "price_path_text": "521 → 回測 510（MA20）→ 反彈 547（進場錨）震盪",
-        "narrative": "股價在MA20與進場錨之間找方向，等法人與均線訊號進一步確認再加減碼。",
-        "invalidation": "收盤跌破 510 本劇本失效，切換劇本三。",
+        "price_path_text": "566 → 回測 554（MA20）→ 反彈 636（近20日高）震盪",
+        "narrative": "股價在MA20與近20日高之間找方向，等法人與均線訊號進一步確認再加減碼。",
+        "invalidation": "收盤跌破 554 本劇本失效，切換劇本三。",
         "action": {
           "stance": "small_entry",
           "text": "維持小量試單，不重壓"
@@ -1032,15 +1038,15 @@
       },
       {
         "id": "risk",
-        "trigger": "收盤跌破 479（防守價）",
+        "trigger": "收盤跌破 521（防守價）",
         "price_path": [
-          521.0,
-          479.3,
-          456.1
+          566.0,
+          520.7,
+          464.9
         ],
-        "price_path_text": "521 → 跌破 479（防守價）→ 下探 456（MA120），守穩才反彈",
+        "price_path_text": "566 → 跌破 521（防守價）→ 下探 465（MA120），守穩才反彈",
         "narrative": "跌破防守位代表波段結構轉弱，先執行紀律不留戀。等止穩訊號出現再評估是否回補。",
-        "invalidation": "站回 479（防守價）本劇本失效，切換劇本二。",
+        "invalidation": "站回 521（防守價）本劇本失效，切換劇本二。",
         "action": {
           "stance": "reduce",
           "text": "跌破即先減碼／執行停損，嚴守紀律不凹單"
@@ -1049,282 +1055,10 @@
         "title": "劇本三・跌破防守，下探支撐"
       }
     ],
-    "prob_note": "機率為規則估計＋歷史校正（樣本 67 筆），不是統計勝率，更不是保證。",
+    "prob_note": "機率為規則估計＋歷史校正（樣本 104 筆），不是統計勝率，更不是保證。",
     "disclaimer": "劇本＝條件推演；價位到了不代表會停，跟著失效條件走。"
   },
   "ohlc": [
-    {
-      "d": "2026-08-13",
-      "o": 406.5,
-      "h": 417.5,
-      "l": 383.0,
-      "c": 387.0,
-      "v": 39599877
-    },
-    {
-      "d": "2026-08-14",
-      "o": 389.0,
-      "h": 389.5,
-      "l": 375.0,
-      "c": 378.0,
-      "v": 15209920
-    },
-    {
-      "d": "2026-08-17",
-      "o": 391.0,
-      "h": 404.5,
-      "l": 388.5,
-      "c": 398.0,
-      "v": 25290270
-    },
-    {
-      "d": "2026-08-18",
-      "o": 400.0,
-      "h": 406.0,
-      "l": 373.5,
-      "c": 374.5,
-      "v": 28852069
-    },
-    {
-      "d": "2026-08-19",
-      "o": 353.5,
-      "h": 374.0,
-      "l": 351.0,
-      "c": 363.5,
-      "v": 17947311
-    },
-    {
-      "d": "2026-08-20",
-      "o": 370.0,
-      "h": 379.0,
-      "l": 359.5,
-      "c": 379.0,
-      "v": 15797053
-    },
-    {
-      "d": "2026-08-21",
-      "o": 377.0,
-      "h": 385.5,
-      "l": 365.5,
-      "c": 373.0,
-      "v": 22049298
-    },
-    {
-      "d": "2026-08-24",
-      "o": 370.5,
-      "h": 372.5,
-      "l": 355.0,
-      "c": 355.0,
-      "v": 12164169
-    },
-    {
-      "d": "2026-08-25",
-      "o": 350.5,
-      "h": 381.5,
-      "l": 349.5,
-      "c": 379.0,
-      "v": 16441553
-    },
-    {
-      "d": "2026-08-26",
-      "o": 378.0,
-      "h": 405.0,
-      "l": 374.0,
-      "c": 405.0,
-      "v": 32598964
-    },
-    {
-      "d": "2026-08-27",
-      "o": 413.0,
-      "h": 445.5,
-      "l": 412.0,
-      "c": 445.5,
-      "v": 37532390
-    },
-    {
-      "d": "2026-08-28",
-      "o": 449.5,
-      "h": 461.5,
-      "l": 434.5,
-      "c": 439.0,
-      "v": 49190657
-    },
-    {
-      "d": "2026-08-31",
-      "o": 434.5,
-      "h": 471.0,
-      "l": 425.0,
-      "c": 447.5,
-      "v": 51770736
-    },
-    {
-      "d": "2026-09-01",
-      "o": 448.5,
-      "h": 492.0,
-      "l": 444.0,
-      "c": 492.0,
-      "v": 56845208
-    },
-    {
-      "d": "2026-09-02",
-      "o": 484.0,
-      "h": 492.0,
-      "l": 468.0,
-      "c": 469.5,
-      "v": 41973805
-    },
-    {
-      "d": "2026-09-03",
-      "o": 478.0,
-      "h": 490.0,
-      "l": 440.0,
-      "c": 446.5,
-      "v": 41028057
-    },
-    {
-      "d": "2026-09-04",
-      "o": 465.0,
-      "h": 465.0,
-      "l": 438.5,
-      "c": 449.5,
-      "v": 24240777
-    },
-    {
-      "d": "2026-09-07",
-      "o": 453.5,
-      "h": 463.0,
-      "l": 446.5,
-      "c": 450.5,
-      "v": 19649017
-    },
-    {
-      "d": "2026-09-08",
-      "o": 457.0,
-      "h": 458.0,
-      "l": 440.0,
-      "c": 441.5,
-      "v": 17327103
-    },
-    {
-      "d": "2026-09-09",
-      "o": 462.0,
-      "h": 478.0,
-      "l": 457.5,
-      "c": 464.0,
-      "v": 36406744
-    },
-    {
-      "d": "2026-09-10",
-      "o": 462.5,
-      "h": 465.0,
-      "l": 452.0,
-      "c": 461.5,
-      "v": 15187006
-    },
-    {
-      "d": "2026-09-11",
-      "o": 449.5,
-      "h": 450.0,
-      "l": 435.0,
-      "c": 437.5,
-      "v": 14614190
-    },
-    {
-      "d": "2026-09-14",
-      "o": 423.0,
-      "h": 451.0,
-      "l": 420.0,
-      "c": 444.0,
-      "v": 13606699
-    },
-    {
-      "d": "2026-09-15",
-      "o": 447.5,
-      "h": 476.0,
-      "l": 445.5,
-      "c": 454.0,
-      "v": 35941582
-    },
-    {
-      "d": "2026-09-16",
-      "o": 469.0,
-      "h": 473.0,
-      "l": 454.0,
-      "c": 472.5,
-      "v": 29234902
-    },
-    {
-      "d": "2026-09-17",
-      "o": 482.0,
-      "h": 507.0,
-      "l": 469.0,
-      "c": 471.0,
-      "v": 47614133
-    },
-    {
-      "d": "2026-09-18",
-      "o": 487.5,
-      "h": 502.0,
-      "l": 467.0,
-      "c": 500.0,
-      "v": 44401092
-    },
-    {
-      "d": "2026-09-21",
-      "o": 497.0,
-      "h": 504.0,
-      "l": 486.0,
-      "c": 490.5,
-      "v": 23656194
-    },
-    {
-      "d": "2026-09-22",
-      "o": 501.0,
-      "h": 515.0,
-      "l": 489.0,
-      "c": 501.0,
-      "v": 33954584
-    },
-    {
-      "d": "2026-09-23",
-      "o": 507.0,
-      "h": 518.0,
-      "l": 486.5,
-      "c": 497.0,
-      "v": 27447172
-    },
-    {
-      "d": "2026-09-24",
-      "o": 495.5,
-      "h": 506.0,
-      "l": 482.0,
-      "c": 502.0,
-      "v": 21692103
-    },
-    {
-      "d": "2026-09-29",
-      "o": 496.5,
-      "h": 498.5,
-      "l": 484.5,
-      "c": 493.0,
-      "v": 15337974
-    },
-    {
-      "d": "2026-09-30",
-      "o": 509.0,
-      "h": 542.0,
-      "l": 509.0,
-      "c": 542.0,
-      "v": 43189140
-    },
-    {
-      "d": "2026-10-01",
-      "o": 546.0,
-      "h": 546.0,
-      "l": 529.0,
-      "c": 538.0,
-      "v": 26937664
-    },
     {
       "d": "2026-10-02",
       "o": 574.0,
@@ -1532,26 +1266,298 @@
       "l": 473.5,
       "c": 521.0,
       "v": 31320873
+    },
+    {
+      "d": "2026-11-12",
+      "o": 522.0,
+      "h": 573.0,
+      "l": 515.0,
+      "c": 517.0,
+      "v": 43278733
+    },
+    {
+      "d": "2026-11-13",
+      "o": 568.0,
+      "h": 568.0,
+      "l": 552.0,
+      "c": 568.0,
+      "v": 29076097
+    },
+    {
+      "d": "2026-11-16",
+      "o": 571.0,
+      "h": 572.0,
+      "l": 512.0,
+      "c": 512.0,
+      "v": 36760368
+    },
+    {
+      "d": "2026-11-17",
+      "o": 461.5,
+      "h": 507.0,
+      "l": 461.5,
+      "c": 481.0,
+      "v": 38468226
+    },
+    {
+      "d": "2026-11-18",
+      "o": 509.0,
+      "h": 510.0,
+      "l": 433.0,
+      "c": 470.0,
+      "v": 51468891
+    },
+    {
+      "d": "2026-11-19",
+      "o": 466.5,
+      "h": 473.0,
+      "l": 423.0,
+      "c": 423.0,
+      "v": 27837084
+    },
+    {
+      "d": "2026-11-20",
+      "o": 381.0,
+      "h": 387.5,
+      "l": 381.0,
+      "c": 381.0,
+      "v": 14633983
+    },
+    {
+      "d": "2026-11-23",
+      "o": 362.0,
+      "h": 414.0,
+      "l": 351.0,
+      "c": 408.5,
+      "v": 33534603
+    },
+    {
+      "d": "2026-11-24",
+      "o": 449.0,
+      "h": 449.0,
+      "l": 449.0,
+      "c": 449.0,
+      "v": 1283552
+    },
+    {
+      "d": "2026-11-25",
+      "o": 422.5,
+      "h": 465.0,
+      "l": 404.5,
+      "c": 404.5,
+      "v": 29368132
+    },
+    {
+      "d": "2026-11-26",
+      "o": 444.5,
+      "h": 444.5,
+      "l": 428.5,
+      "c": 444.5,
+      "v": 14550038
+    },
+    {
+      "d": "2026-11-27",
+      "o": 460.5,
+      "h": 476.5,
+      "l": 438.5,
+      "c": 444.5,
+      "v": 53886707
+    },
+    {
+      "d": "2026-11-30",
+      "o": 478.0,
+      "h": 488.5,
+      "l": 476.0,
+      "c": 488.5,
+      "v": 26581008
+    },
+    {
+      "d": "2026-12-01",
+      "o": 523.0,
+      "h": 537.0,
+      "l": 508.0,
+      "c": 537.0,
+      "v": 27122700
+    },
+    {
+      "d": "2026-12-02",
+      "o": 563.0,
+      "h": 590.0,
+      "l": 552.0,
+      "c": 564.0,
+      "v": 51759085
+    },
+    {
+      "d": "2026-12-03",
+      "o": 569.0,
+      "h": 612.0,
+      "l": 566.0,
+      "c": 612.0,
+      "v": 54484030
+    },
+    {
+      "d": "2026-12-04",
+      "o": 603.0,
+      "h": 612.0,
+      "l": 571.0,
+      "c": 584.0,
+      "v": 35566851
+    },
+    {
+      "d": "2026-12-07",
+      "o": 572.0,
+      "h": 574.0,
+      "l": 526.0,
+      "c": 526.0,
+      "v": 23356229
+    },
+    {
+      "d": "2026-12-08",
+      "o": 540.0,
+      "h": 578.0,
+      "l": 526.0,
+      "c": 578.0,
+      "v": 33346511
+    },
+    {
+      "d": "2026-12-09",
+      "o": 587.0,
+      "h": 591.0,
+      "l": 542.0,
+      "c": 561.0,
+      "v": 54810640
+    },
+    {
+      "d": "2026-12-10",
+      "o": 600.0,
+      "h": 602.0,
+      "l": 555.0,
+      "c": 565.0,
+      "v": 39407916
+    },
+    {
+      "d": "2026-12-11",
+      "o": 524.0,
+      "h": 532.0,
+      "l": 509.0,
+      "c": 509.0,
+      "v": 13295716
+    },
+    {
+      "d": "2026-12-14",
+      "o": 500.0,
+      "h": 535.0,
+      "l": 492.5,
+      "c": 506.0,
+      "v": 35947617
+    },
+    {
+      "d": "2026-12-15",
+      "o": 494.5,
+      "h": 521.0,
+      "l": 472.0,
+      "c": 501.0,
+      "v": 38611483
+    },
+    {
+      "d": "2026-12-16",
+      "o": 492.5,
+      "h": 550.0,
+      "l": 451.5,
+      "c": 532.0,
+      "v": 46857472
+    },
+    {
+      "d": "2026-12-17",
+      "o": 552.0,
+      "h": 585.0,
+      "l": 551.0,
+      "c": 585.0,
+      "v": 22367786
+    },
+    {
+      "d": "2026-12-18",
+      "o": 621.0,
+      "h": 635.0,
+      "l": 570.0,
+      "c": 586.0,
+      "v": 64498857
+    },
+    {
+      "d": "2026-12-21",
+      "o": 616.0,
+      "h": 623.0,
+      "l": 574.0,
+      "c": 579.0,
+      "v": 32770892
+    },
+    {
+      "d": "2026-12-22",
+      "o": 572.0,
+      "h": 636.0,
+      "l": 568.0,
+      "c": 575.0,
+      "v": 71719777
+    },
+    {
+      "d": "2026-12-23",
+      "o": 576.0,
+      "h": 589.0,
+      "l": 518.0,
+      "c": 518.0,
+      "v": 41131531
+    },
+    {
+      "d": "2026-12-24",
+      "o": 529.0,
+      "h": 553.0,
+      "l": 502.0,
+      "c": 537.0,
+      "v": 38865617
+    },
+    {
+      "d": "2026-12-28",
+      "o": 528.0,
+      "h": 540.0,
+      "l": 499.0,
+      "c": 525.0,
+      "v": 25774472
+    },
+    {
+      "d": "2026-12-29",
+      "o": 543.0,
+      "h": 577.0,
+      "l": 531.0,
+      "c": 577.0,
+      "v": 31174365
+    },
+    {
+      "d": "2026-12-30",
+      "o": 573.0,
+      "h": 576.0,
+      "l": 547.0,
+      "c": 566.0,
+      "v": 27715180
     }
   ],
   "mid_long_reads": {
     "swing": {
       "bias": "中性偏多",
-      "path_text": "回測 MA20 510 不破後，可挑戰 進場錨 547",
-      "flip_condition": "跌破 MA20 510 且連 2 日賣超 → 轉中性偏空",
+      "path_text": "回測 MA20 554 不破後，可挑戰 進場錨 636",
+      "flip_condition": "跌破 MA20 554 且連 2 日賣超 → 轉中性偏空",
       "basis": [
         "月線結構偏多",
-        "估值便宜",
+        "估值合理",
         "外資籌碼偏弱"
       ]
     },
     "mid": {
       "bias": "偏多",
-      "path_text": "回測 MA20 510 不破後，可挑戰 進場錨 547",
-      "flip_condition": "跌破 MA20 510 且連 2 日賣超 → 轉中性偏空",
+      "path_text": "回測 MA20 554 不破後，可挑戰 進場錨 636",
+      "flip_condition": "跌破 MA20 554 且連 2 日賣超 → 轉中性偏空",
       "basis": [
-        "估值便宜（PER 分位 31%）",
-        "營收 YoY +31.9%，近3月動能放緩（加速度 -1.5pp）",
+        "估值合理（PER 分位 37%）",
+        "營收 YoY +29.8%，近3月動能放緩（加速度 -1.8pp）",
         "產業別：半導體業"
       ]
     }
